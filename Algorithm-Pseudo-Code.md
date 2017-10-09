@@ -1,0 +1,14 @@
+For building our classifier we used the following pseudo code given in the MRS book at 13.7:
+TRAINMULTINOMIALNB(C, D)
+
+    1 V ← EXTRACTVOCABULARY(D)
+    2 N ← COUNTDOCS(D)
+    3 for each c ∈ C
+    4 do Nc ← COUNTDOCSINCLASS(D, c)
+    5 prior[c] ← Nc/N
+    6 textc ← CONCATENATETEXTOFALLDOCSINCLASS(D, c)
+    7 for each t ∈ V
+    8 do Tct ← COUNTTOKENSOFTERM(textc, t)
+    9 for each t ∈ V
+    10 do condprob[t][c] ← Tct+1/∑t′(Tct′+1)
+    11 return V, prior, condprob
