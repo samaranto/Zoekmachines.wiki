@@ -1,5 +1,8 @@
-# This function classifies a given document and can be used for several datasets (titel, vraag or both). it uses the multinonial
-# NB. It tokenizes the input document and stips all stop words.
+This function classifies a given document and can be used for several datasets (titel, vraag or both). it uses the 
+ multinonial  
+NB. It tokenizes the input document and stips all stop words.
+
+
     def applyMultinomialNB(prior,condprob,collumn, d_index):
     words_corpus = load_obj('BoW_' + collumn + '_all')
     d = return_document(collumn, d_index)
