@@ -20,3 +20,12 @@ The implementation is as follows:
         step4 = (N00 / N) * np.log2((N * N00 / ((N01 + N00) * (N10 + N00))))
         mutualinformation_tc = step1 + step2 + step3 + step4
         return np.nan_to_num(mutualinformation_tc)
+
+And for all terms in all classes:
+    def all_ml_title():
+        files = load_obj('BoW_titel_all')
+        for c in ministries:
+            mutual_dict = {c: mutual_information_title(t,c) for t in files}
+            print mutual_dict.most_common(10)
+        return mutual_dict
+    alltitle = all_ml_title()
