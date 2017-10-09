@@ -15,6 +15,7 @@ TRAINMULTINOMIALNB(C, D)
 
 
 APPLYMULTINOMIALNB(C, V, prior, condprob, d)
+
     1 W ← EXTRACTTOKENSFROMDOC(V, d)
     2 for each c ∈ C
     3 do score[c] ← log prior[c]
