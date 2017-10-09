@@ -1,0 +1,1 @@
+We decided to save all normalised words belonging to certain classes to be saved in seperate files. This was done once and made the process of calling these items fast. Because of the fact that they were saved in seperate files, we could call certain index positions in the file which correlated with positions in our python index. 
