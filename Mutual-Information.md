@@ -22,6 +22,7 @@ The implementation is as follows:
         return np.nan_to_num(mutualinformation_tc)
 
 And for all terms in all classes:
+
     def all_ml_title():
         files = load_obj('BoW_titel_all')
         for c in ministries:
