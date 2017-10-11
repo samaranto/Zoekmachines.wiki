@@ -2,6 +2,6 @@ The algorithm for calculating mutual information was made although it was so slo
 
 We made our own implementation for calculating the precision recall and f1-score. We then got the following results:
 
-The precision we got was: 0.3
-The recall we got was: 0.4
-The F1-score we got was: 0.329
+---The precision we got was: 0.3
+---The recall we got was: 0.4
+---The F1-score we got was: 0.329
